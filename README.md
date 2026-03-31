@@ -1,3 +1,5 @@
+[![Audited by Recon](https://getrecon.xyz/api/badge?type=audited)](https://getrecon.xyz)
+
 ## Renzo Fuzzing
 
 This repo is based around a fuzzing harness built with Recon, located in the test/recon directory to allow testing properties of the Renzo system. 
